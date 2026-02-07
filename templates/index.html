@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hikayati </title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">📖</div>
+      <div>
+        <div class="name">Hikayati </div>
+        <div class="tag">Palestinian Voice to Book</div>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button class="icon-btn" id="themeBtn">🌙</button>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="hero">
+      <div class="hero-badge"> VOICE TO BOOK MAGIC </div>
+      <h1 class="hero-title">Create Your Book</h1>
+      <p class="hero-desc">
+        Transform your voice into beautiful stories with stunning illustrations.
+      </p>
+
+      <div class="feature-row">
+        <div class="feature">🎤 Speak in Arabic</div>
+        <div class="feature">✨ AI Creates</div>
+        <div class="feature">🛡️ Age-Adapted</div>
+        <div class="feature">💛 Palestinian Culture</div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 class="section-title">Who is this for?</h2>
+
+      <div class="grid-2">
+        <button class="choice active" id="childBtn"> Child</button>
+        <button class="choice" id="adultBtn"> Adult</button>
+      </div>
+
+      <h2 class="section-title" style="margin-top: 18px;">What type of book?</h2>
+      <div class="grid-3">
+        <button class="choice active"> Story</button>
+        <button class="choice"> Recipes</button>
+        <button class="choice"> Novel</button>
+      </div>
+
+      <div class="record-area">
+        <div class="mic-circle" id="recordBtn">🎙️</div>
+        <h3 class="record-title">Tap to record your content</h3>
+        <p class="record-desc">Share your story idea in Arabic. We'll create a beautiful story for children.</p>
+
+        <div class="or">or</div>
+
+        <label class="upload-btn">
+           Upload audio file
+          <input type="file" id="audioFile" accept="audio/*" hidden />
+        </label>
+      </div>
+
+      <div class="loading" id="loadingBox">
+        <div class="spinner"></div>
+        <div>
+          <div class="loading-title">Converting your voice to text...</div>
+          <div class="loading-sub">Please wait while we work our magic</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="result" id="resultBox">
+      <div class="safe-bar">
+        <div class="safe-left">
+           <b>Safe for Children</b>
+          <div class="safe-sub">This story is appropriate for all ages.</div>
+        </div>
+        <div class="safe-right">
+          <span id="safePercent">95% Safe</span>
+          <div class="bar"><div class="bar-fill" style="width:95%"></div></div>
+        </div>
+      </div>
+
+      <div class="story-card">
+        <div class="story-head">
+          <div>
+            <div class="story-title" id="storyTitle">Your Story</div>
+            <div class="story-sub">Generated from your voice</div>
+          </div>
+          <div class="badge" id="badgeSafe">safe (95%)</div>
+        </div>
+
+        <div class="page-nav">
+          <button class="nav-btn" id="prevBtn">←</button>
+          <div class="page-indicator" id="pageIndicator">Page 1/6</div>
+          <button class="nav-btn" id="nextBtn">→</button>
+        </div>
+
+        <div class="slide">
+          <img id="slideImg" src="" alt="scene" />
+          <p class="slide-text" id="slideText" dir="rtl"></p>
+        </div>
+
+        <div class="dots" id="dots"></div>
+
+        <div class="moral">
+          ❤️ <b>Moral Lesson</b>
+          <p id="moralText" dir="rtl"></p>
+        </div>
+
+        <div class="story-footer">
+          <div class="crafted"> Lovingly crafted from your voice</div>
+          <a class="pdf-btn" id="pdfBtn" href="#" target="_blank">⬇ Download as PDF</a>
+        </div>
+      </div>
+
+      <button class="try-btn" id="tryAgainBtn">🔄 Create Another Story</button>
+    </section>
+
+    <section class="about">
+      <b>About Hikayati:</b> A voice-based storytelling platform designed for Palestinians, especially children and elders.
+      Record your stories in Arabic, and we’ll transform them into beautiful, child-safe tales with illustrations.
+      <div class="about-sub">Built with love for preserving Palestinian culture and heritage.</div>
+    </section>
+
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
